@@ -224,4 +224,4 @@ killblanks There are still many functions to be improved in the future, which is
 * Support react && angular
 * Complete demo
 
-Welcome to the front-end friends to leave your own opinions in [issue](https://github.com/warpcgd/killblanks) and refuse to use prostitutes. If you have time, please [killblanks](https://github.com/warpcgd/ killblanks) Click ⭐.
+Welcome to the front-end friends to leave your own opinions in [issue](https://github.com/warpcgd/killblanks), If you have time, please [killblanks](https://github.com/warpcgd/ killblanks) Click ⭐.
