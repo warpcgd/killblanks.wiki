@@ -116,8 +116,6 @@ Killblanks is very convenient to use, if you understand the principle, you can g
 
 * For example, like what is done in [DEMO](https://github.com/warpcgd/killblanks/blob/main/packages/docs%26demo/docs/.vuepress/components/effect/basic/index.vue)
 
-&#x200B;
-
     // index.vue
     <template>
       <div class="container">
@@ -184,7 +182,7 @@ Killblanks is very convenient to use, if you understand the principle, you can g
 
 # Final effect
 
-![](https://camo.githubusercontent.com/4072fde1ba4ca6dcbffa8c482ffeb65e8b3318ad91a856a03212f9a11cebda64/68747470733a2f2f70332d6a75656a696e2e62797465696d672e636f6d2f746f732d636e2d692d6b3375316662706663702f36646533373837613865646134346164613332366464303466613437333839377e74706c762d6b3375316662706663702d77617465726d61726b2e696d616765)
+![](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/6de3787a8eda44ada326dd04fa473897~tplv-k3u1fbpfcp-watermark.image)
 
 # Performance
 
