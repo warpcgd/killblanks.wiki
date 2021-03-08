@@ -180,8 +180,9 @@ Killblanks is very convenient to use, if you understand the principle, you can g
     </script>
 ```
 ### 5. Enter PRERENDER_SKELETON in the browser's console
-
+```sh
     Enter `PRERENDER_SKELETON` in the Chrome console to start the skeleton screen preview
+```
 
 # Final effect
 
