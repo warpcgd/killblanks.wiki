@@ -75,11 +75,11 @@ This project officially started in 2020. After half a year of debugging and deve
 
 # Principle
 
-![](https://camo.githubusercontent.com/4c74720519703c4df8b065d7f41350336a66e4a96a48f540f24a817bd67b5e49/68747470733a2f2f70392d6a75656a696e2e62797465696d672e636f6d2f746f732d636e2d692d6b3375316662706663702f37386366613134616466646534646264393433396135656131393439623639357e74706c762d6b3375316662706663702d77617465726d61726b2e696d616765)
-
 Use `Purpeteer` to simulate the browser request page function, and load the Google plug-in [@killblanks/skeleton-ext](https://warpcgd.github.io/killblanks/guides/skeleton-ext/#_1-%E5%AE %89%E8%A3%85) Generate the page of the skeleton screen component, straight out the `html` file
 
 # Frame
+
+![](https://camo.githubusercontent.com/4c74720519703c4df8b065d7f41350336a66e4a96a48f540f24a817bd67b5e49/68747470733a2f2f70392d6a75656a696e2e62797465696d672e636f6d2f746f732d636e2d692d6b3375316662706663702f37386366613134616466646534646264393433396135656131393439623639357e74706c762d6b3375316662706663702d77617465726d61726b2e696d616765)
 
 Currently [Killblanks](https://warpcgd.github.io/killblanks/) is built on [lerna](https://github.com/lerna/lerna) and consists of three core functions
 
