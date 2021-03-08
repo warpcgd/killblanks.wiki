@@ -210,7 +210,7 @@ export default skeletonLoader
 ## 最后效果
 
 <p align="center">
-  <img src="https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/6de3787a8eda44ada326dd04fa473897~tplv-k3u1fbpfcp-watermark.image" width="150" />
+  <img src="https://o-static.ihago.net/skeleton/d50dd0e429df79ae5a2f17e55e519392/preview.gif" width="150" />
 </p>
 
 ## 性能
