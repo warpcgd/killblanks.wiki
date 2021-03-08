@@ -65,7 +65,7 @@ When I searched for a solution, I found that someone had proposed a placeholder 
 
 Yes, it is [@Jocs](https://github.com/Jocs), who shared [A scheme for automatically generating skeleton screens](https://github.com/Jocs/jocs.github .io/issues/22), and the subsequent open source [page-skeleton-webpack-plugin](https://github.com/ElemeFE/page-skeleton-webpack-plugin), providing a lower cost solution The plan of the skeleton screen provides a new idea for the realization of the skeleton screen. For the specific plan, please see his article
 
-It is a pity that the `page-skeleton-webpack-plugin` has not been updated and maintained for three years. Although it is a very feasible solution, there is still a lot of room for improvement, so I decided to use the `page-skeleton-webpack-plugin` On the basis of \`, provide a more convenient solution, this is the origin of [Killblanks](https://warpcgd.github.io/killblanks/)
+It is a pity that the `page-skeleton-webpack-plugin` has not been updated and maintained for three years. Although it is a very feasible solution, there is still a lot of room for improvement, so I decided to use the `page-skeleton-webpack-plugin` On the basis of, provide a more convenient solution, this is the origin of [Killblanks](https://warpcgd.github.io/killblanks/)
 
 # [Killblanks](https://warpcgd.github.io/killblanks/)
 
@@ -115,7 +115,7 @@ Killblanks is very convenient to use, if you understand the principle, you can g
 ## 4. Use the generated skeleton screen components in the project
 
 * For example, like what is done in [DEMO](https://github.com/warpcgd/killblanks/blob/main/packages/docs%26demo/docs/.vuepress/components/effect/basic/index.vue)
-
+```js
     // index.vue
     <template>
       <div class="container">
@@ -150,6 +150,8 @@ Killblanks is very convenient to use, if you understand the principle, you can g
       }
     }
     </script>
+```
+```js
     // skeleton.vue
       <script>
     import Vue from 'vue'
@@ -175,7 +177,7 @@ Killblanks is very convenient to use, if you understand the principle, you can g
     }
     export default skeletonLoader
     </script>
-
+```
 ## 5. Enter PRERENDER_SKELETON in the browser's console
 
     Enter `PRERENDER_SKELETON` in the Chrome console to start the skeleton screen preview
