@@ -182,7 +182,7 @@ Killblanks is very convenient to use, if you understand the principle, you can g
 
 # Final effect
 
-![](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/6de3787a8eda44ada326dd04fa473897~tplv-k3u1fbpfcp-watermark.image)
+![](https://o-static.ihago.net/skeleton/d50dd0e429df79ae5a2f17e55e519392/preview.gif)
 
 # Performance
 
