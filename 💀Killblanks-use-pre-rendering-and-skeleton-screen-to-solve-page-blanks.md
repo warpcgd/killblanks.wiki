@@ -2,9 +2,9 @@
 
 > White screens have always been a major problem that has plagued the front-end when the CSR project was born. How to increase the waiting time of users, reduce the bounce rate, and improve the page performance under the condition of low cost is the front-end has been solving problems. This kind of solution directly generates a skeleton screen from the page node, and pre-renders the user to display the outline of the content while waiting for the content to load, providing a better user experience and making the content feel faster.
 
-![](https://camo.githubusercontent.com/1ff3890ec174e86b4c33565a7dfc64798e31ced8834abdcce8c10669d979a29d/68747470733a2f2f70392d6a75656a696e2e62797465696d672e636f6d2f746f732d636e2d692d6b3375316662706663702f33633234306432376437343834633339623435346132336437383034343463647e74706c762d6b3375316662706663702d77617465726d61726b2e696d616765)
-
 # How does the white screen come about
+
+![](https://camo.githubusercontent.com/1ff3890ec174e86b4c33565a7dfc64798e31ced8834abdcce8c10669d979a29d/68747470733a2f2f70392d6a75656a696e2e62797465696d672e636f6d2f746f732d636e2d692d6b3375316662706663702f33633234306432376437343834633339623435346132336437383034343463647e74706c762d6b3375316662706663702d77617465726d61726b2e696d616765)
 
 This is a screenshot of the `Chrome performance` of a normal CSR project. As you can see from the snapshot, the time for the white screen is about 330ms.
 
