@@ -51,9 +51,8 @@ That's right, `ugly` or `unfriendly`, `feeling that the internet speed is very s
 
 It can be found by comparing the two screenshots
 
-* 1. The picture is not loaded, causing a large area of ​​color blocks on the page
-
-* 2. The back-end request is not returned, which also caused the vacancy of the page and even the deformation of the frame
+- 1. The picture is not loaded, causing a large area of ​​color blocks on the page
+- 2. The back-end request is not returned, which also caused the vacancy of the page and even the deformation of the frame
 
 We found that the problem is mainly in the placeholder element. If the element can be placed in advance, the pre-rendering can render a very beautiful page, so is there any placeholder element that is `convenient` `fast` `good-looking`?
 
@@ -75,7 +74,7 @@ This project officially started in 2020. After half a year of debugging and deve
 
 # Principle
 
-Use `Purpeteer` to simulate the browser request page function, and load the Google plug-in [@killblanks/skeleton-ext](https://warpcgd.github.io/killblanks/guides/skeleton-ext/#_1-%E5%AE %89%E8%A3%85) Generate the page of the skeleton screen component, straight out the `html` file
+Use `Purpeteer` to simulate the browser request page function, and load the Google plug-in [@killblanks/skeleton-ext](https://warpcgd.github.io/killblanks/en/guides/skeleton-ext/) Generate the page of the skeleton screen component, straight out the `html` file
 
 # Frame
 
@@ -91,11 +90,11 @@ Currently [Killblanks](https://warpcgd.github.io/killblanks/) is built on [lerna
 
 Killblanks is very convenient to use, if you understand the principle, you can get started in three minutes
 
-## 1. Installation
+### 1. Installation
 
       yarn add @killblanks/prerender -D
 
-## 2. Configuration
+### 2. Configuration
 
     // webpack.config.js
     const prerender = require('@killblanks/prerender')
@@ -108,13 +107,14 @@ Killblanks is very convenient to use, if you understand the principle, you can g
 
 * For detailed steps, please see [@killblanks/prerender](https://warpcgd.github.io/killblanks/guides/prerender/)
 
-## 3. Use @killblanks/skeleton-ext
+### 3. Use @killblanks/skeleton-ext
 
 * For detailed steps, please see [@killblanks/skeleton-ext](https://warpcgd.github.io/killblanks/guides/skeleton-ext/)
 
-## 4. Use the generated skeleton screen components in the project
+### 4. Use the generated skeleton screen components in the project
 
 * For example, like what is done in [DEMO](https://github.com/warpcgd/killblanks/blob/main/packages/docs%26demo/docs/.vuepress/components/effect/basic/index.vue)
+
 ```js
     // index.vue
     <template>
@@ -151,6 +151,7 @@ Killblanks is very convenient to use, if you understand the principle, you can g
     }
     </script>
 ```
+
 ```js
     // skeleton.vue
       <script>
@@ -178,7 +179,7 @@ Killblanks is very convenient to use, if you understand the principle, you can g
     export default skeletonLoader
     </script>
 ```
-## 5. Enter PRERENDER_SKELETON in the browser's console
+### 5. Enter PRERENDER_SKELETON in the browser's console
 
     Enter `PRERENDER_SKELETON` in the Chrome console to start the skeleton screen preview
 
@@ -190,24 +191,24 @@ Killblanks is very convenient to use, if you understand the principle, you can g
 
 Finally, look at the `abtest` test, [Killblanks](https://warpcgd.github.io/killblanks/) brought about the changes in page performance data
 
-## Data Sources
+### Data Sources
 
 Use the company's online activities in Indonesia to conduct abtest to obtain relevant data
 
-## Data
+### Data
 
 |type|total|fcp|lcp|
 |:-|:-|:-|:-|
 |@killblanks|1532|536ms|661ms|
 |Normal|1730|990ms|993ms|
 
-## [First-contentful-paint(fcp)](https://github.com/w3c/paint-timing)
+### [First-contentful-paint(fcp)](https://github.com/w3c/paint-timing)
 
 ![](https://camo.githubusercontent.com/536effa7f6f206efc51ca55e3b1d642855b9c6d5918c2e06ad206d7c484da685/68747470733a2f2f70332d6a75656a696e2e62797465696d672e636f6d2f746f732d636e2d692d6b3375316662706663702f62393535643866333864346134326632626565306637663230373434643131647e74706c762d6b3375316662706663702d77617465726d61726b2e696d616765)
 
 * FCP average comparison: 536: 990 @killblanks can increase `454ms`, an average increase of `45%`
 
-## [Largest-contentful-paint(lcp)](https://web.dev/optimize-lcp/)
+### [Largest-contentful-paint(lcp)](https://web.dev/optimize-lcp/)
 
 ![](https://camo.githubusercontent.com/18a8945f053dd12ed34dbce616766d509fec68e91ff9593285ec1d89f14ae792/68747470733a2f2f70392d6a75656a696e2e62797465696d672e636f6d2f746f732d636e2d692d6b3375316662706663702f62393535643866333864346134326632626565306637663230373434643131647e74706c762d6b3375316662706663702d77617465726d61726b2e696d616765)
 
